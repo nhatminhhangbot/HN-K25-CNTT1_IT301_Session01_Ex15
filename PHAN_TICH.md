@@ -78,8 +78,8 @@ Thời gian đo với 50.000 đơn: 0.0188 giây (Python 3.14, Windows 10)
 
 Mã giả:
 Hàm loyal_customers_fast(buyers, min_orders):
-NẾU min_orders <= 0 HOẶC buyers rỗng:
-TRẢ VỀ []
+    NẾU min_orders <= 0 HOẶC buyers rỗng:
+        TRẢ VỀ []
 
     # Chuẩn hóa chữ hoa và bỏ khoảng trắng hai đầu (không sửa list đầu vào), rồi xếp tăng dần
     codes = sắp_xếp_tăng_dần([b.strip().upper() VỚI b TRONG buyers])
