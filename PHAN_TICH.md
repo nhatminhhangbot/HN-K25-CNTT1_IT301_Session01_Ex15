@@ -78,20 +78,28 @@ Thời gian đo với 50.000 đơn: 0.0188 giây (Python 3.14, Windows 10)
 
 Mã giả:
 Hàm loyal_customers_fast(buyers, min_orders):
-Nếu min_orders <= 0 hoặc buyers rỗng: trả về []
-codes = sắp_xếp_tăng_dần([b.strip().upper() với b trong buyers])
-result = []
-dem = 1
-Với i từ 1 đến độ_dài(codes) - 1:
-Nếu codes[i] == codes[i - 1]:
-dem = dem + 1
-Ngược lại:
-Nếu dem >= min_orders:
-thêm codes[i - 1] vào result
-dem = 1
-Nếu dem >= min_orders:
-thêm codes[độ_dài(codes) - 1] vào result
-Trả về result
+NẾU min_orders <= 0 HOẶC buyers rỗng:
+TRẢ VỀ []
+
+    # Chuẩn hóa chữ hoa và bỏ khoảng trắng hai đầu (không sửa list đầu vào), rồi xếp tăng dần
+    codes = sắp_xếp_tăng_dần([b.strip().upper() VỚI b TRONG buyers])
+    result = []
+    count = 1
+
+    # Duyệt từ phần tử thứ 2 để đếm độ dài từng cụm mã giống nhau liên tiếp
+    VỚI i TỪ 1 ĐẾN độ_dài(codes) - 1:
+        NẾU codes[i] == codes[i - 1]:
+            count = count + 1
+        NGƯỢC LẠI:
+            NẾU count >= min_orders:
+                THÊM codes[i - 1] VÀO result
+            count = 1
+
+    # Xử lý cụm cuối cùng sau khi kết thúc vòng lặp
+    NẾU count >= min_orders:
+        THÊM codes[độ_dài(codes) - 1] VÀO result
+
+    TRẢ VỀ result
 
 | Tiêu chí                         | Mã AI đã sửa                         | Giải pháp thứ hai                    |
 | -------------------------------- | ------------------------------------ | ------------------------------------ |
