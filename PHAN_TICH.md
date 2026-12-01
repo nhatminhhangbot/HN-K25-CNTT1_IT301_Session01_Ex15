@@ -56,7 +56,7 @@ Dữ liệu nhỏ nhất: `buyers = ["KH02", "KH01"]`, `min_orders = 1` (dùng `
 
 Số lần so sánh của count() với n đơn của n khách khác nhau: vòng lặp chạy n lần, mỗi lần `count()` so sánh n phần tử $\rightarrow$ tổng cộng **n^2** lần so sánh.
 
-Số lần so sánh của `in result`: ở lần lặp thứ i (i = 0, 1, \dots, n-1), `result` có tối đa i phần tử nên `b not in result` so sánh tối đa i lần; tổng tối đa qua n bước là \sum\_{i=0}^{n-1} i = \frac{n(n-1)}{2} lần so sánh.
+Số lần so sánh của `in result`: ở lần lặp thứ i (i = 0, 1, \dots, n-1), `result` có tối đa i phần tử nên `b not in result` so sánh tối đa i lần; tổng tối đa qua n bước là `0 + 1 + 2 + ... + (n - 1) = n(n - 1) / 2` lần so sánh.
 
 Big-O thời gian: O(n^2) ; bộ nhớ phụ: O(k), với k là số khách đủ điều kiện (trường hợp xấu nhất k = n khi mọi khách đều đạt ngưỡng, nên bộ nhớ phụ là O(n)).
 
